@@ -4,7 +4,7 @@
   "type": "module",
   "description": "CLI to create a new Kirari Astro blog project",
   "bin": {
-    "create-kirari": "./dist/index.js"
+    "create-kirari": "dist/index.js"
   },
   "exports": {
     ".": {
@@ -45,7 +45,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/Sheyiyuan/create-kirari"
+    "url": "git+https://github.com/Sheyiyuan/create-kirari.git"
   },
-  "homepage": "https://github.com/Sheyiyuan/astro-theme-kirari#readme"
+  "homepage": "https://github.com/Sheyiyuan/astro-theme-kirari#readme",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
 }
